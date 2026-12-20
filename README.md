@@ -5,7 +5,7 @@ Sistem monitoring panel surya berbasis web (**PHP 8.1+ & MySQL/MariaDB**) dengan
 > **Mata Kuliah:** Pemrograman Web — S1 Teknik Elektro, Fakultas Teknik, Universitas Tidar  
 > **Dosen Pengampu:** Imam Adi Nata, M.Kom.  
 > **Disusun oleh:** Ashif Alfaruq (NIM 2340501135)  
-> **Repository:** https://github.com/shiluq/9
+> **Repository:** https://github.com/shiluq/monitoring-surya
 
 ---
 
