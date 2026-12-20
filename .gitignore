@@ -1,9 +1,12 @@
-config.php
+# Kredensial dan konfigurasi lokal (JANGAN di-commit)
+monitoring_surya_form/config.php
 .env
 .env.*
 !.env.example
-*.log
+
+# File sistem / editor
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+*.log
